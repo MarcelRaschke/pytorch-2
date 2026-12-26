@@ -1,0 +1,7 @@
+version: "1"
+rules:
+  - base: master
+    upstream: pytorch:main
+    mergeMethod: hardreset
+    mergeUnstable: true
+label: ":arrow_heading_down: pull"
